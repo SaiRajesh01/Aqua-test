@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "formatVersion": "2.0.0",
+  "destination": {
+    "login": "sairajesh01",
+    "repository": "sairajesh01/aqua-test",
+    "branch": "main"
+  },
+  "authoritativeProgressPath": ".aqua/progress/sairajesh01/main.json",
+  "migration": {
+    "minimumReaderSchema": 1,
+    "unsupportedSchemaPolicy": "preserve-and-do-not-overwrite"
+  },
+  "managedPaths": [
+    ".aqua/manifest.json",
+    ".aqua/progress/sairajesh01/main.json",
+    ".aqua/portfolio-metadata.json",
+    ".aqua/catalog/",
+    ".aqua/coding-activity.svg"
+  ],
+  "recordSchema": {
+    "acceptedSubmission": "verified accepted submission metadata; source remains in the solution file",
+    "timestampProvenance": [
+      "verified-acceptance",
+      "live-observed",
+      "capture-estimate",
+      "unavailable"
+    ],
+    "sourceStorage": "solution-files-only"
+  }
+}
